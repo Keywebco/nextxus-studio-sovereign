@@ -4,7 +4,7 @@ The Sanctuary pillar — the sovereign, doctrine-first site for nextxus.studio, 
 
 ## Live
 
-https://keywebco.github.io/nextxus-studio-sovereign/
+https://next-xus.net/nextxus-studio-sovereign/
 
 ## What's here
 
@@ -15,4 +15,4 @@ https://keywebco.github.io/nextxus-studio-sovereign/
 - `LINK_REGISTRY.json` — the pillar link registry (Throne: nextxus.tech, Core: next-xus.org/core, Archive: nextxus.org, Sanctuary: nextxus.studio, Outpost: next-xus.com; payment links; doctrine: Five Doctrines 2026-08-23)
 - `.gitlab-ci.yml` — CI configuration
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).

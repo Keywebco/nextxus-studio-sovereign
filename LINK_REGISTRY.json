@@ -4,11 +4,11 @@
   "pillar": "Sanctuary",
   "doctrine": "Five Doctrines 2026-08-23",
   "pillars": {
-    "throne": "https://nextxus.tech",
+    "throne": "https://next-xus.net/nextxus-tech-sovereign/",
     "core": "https://next-xus.org/core/",
-    "archive": "https://nextxus.org",
-    "sanctuary": "https://nextxus.studio",
-    "outpost": "https://next-xus.com"
+    "archive": "https://next-xus.net/nextxus-org-sovereign/",
+    "sanctuary": "https://next-xus.net/nextxus-studio-sovereign/",
+    "outpost": "https://next-xus.net/next-xus-com-sovereign/"
   },
   "payment": {
     "primary": "https://keywebster.gumroad.com",
